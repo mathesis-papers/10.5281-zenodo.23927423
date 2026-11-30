@@ -1,6 +1,7 @@
 {
   "git_blobs": {
     ".github/workflows/pages.yml": "7879724db1358178aad7e9bed326a44be44f5a6a",
+    ".mathesis/collection-history.json": "dbe2a1bf0892ea6eadbc405ae21be59636780888",
     ".mathesis/generated.json": "990fbf1931c5bcc3be774b242907a7331da3fb6d",
     "CHANGELOG.md": "83d850e8aa9f0e1b398ddbd0944c3e2427efb4be",
     "CITATION.cff": "0531626b07057006801d12db36b960c20861a84a",
@@ -18,6 +19,9 @@
     "site/en/index.html": "0ca30e57827fe4ee6935a736203177fe49fd144f",
     "site/index.html": "96aaf35750149f8cf1ccdb2fb891852c9d1b728c",
     "site/mathesis-materials.json": "61436dc4a12c7ef5e9ec9f583cf7ba7153844e97",
+    "site/versions/v3/publication/paper.json": "fc942e91f9f09aa1926700cb8c6221475c5755ec",
+    "site/versions/v3/publication/paper.pdf": "19f22935c94160268f965b73dac9b5ded064d2e0",
+    "site/versions/v3/publication/source.archive": "17635a24bc18e52c24babbd2ad461c948967d40a",
     "site/zh/index.html": "0efe76dfa4ba1b6600d78dad43be5e3e60bed74f",
     "source.archive": "cf5520eadacaa882bbf7257fd746e6a4e01da655",
     "versions/v2/.mathesis/generated.json": "9a8718723315a7debabb3ac8b228e1241ee59138",
@@ -34,11 +38,15 @@
     "versions/v2/manuscript/okada-conjectures-20261103/verify.py": "32961aa668f1d9a85a0f161cd365ca77f2304dad",
     "versions/v2/paper.json": "dc93d3152b9810a9397e7269267efe8bb3e64ffe",
     "versions/v2/paper.pdf": "547f5844baaa3b1bc7a01cc399045261fa2a9fa7",
-    "versions/v2/source.archive": "cf5520eadacaa882bbf7257fd746e6a4e01da655"
+    "versions/v2/source.archive": "cf5520eadacaa882bbf7257fd746e6a4e01da655",
+    "versions/v3/publication/paper.json": "fc942e91f9f09aa1926700cb8c6221475c5755ec",
+    "versions/v3/publication/paper.pdf": "19f22935c94160268f965b73dac9b5ded064d2e0",
+    "versions/v3/publication/source.archive": "17635a24bc18e52c24babbd2ad461c948967d40a"
   },
   "schema": "mathesis.paper-collection.v1",
   "sha256": {
     ".github/workflows/pages.yml": "f15d983dcb8f324ffdedb50b05f7380e11fda8723d49b5c8f10ef0f414612372",
+    ".mathesis/collection-history.json": "70a82544fec904d7882b311e115ba4cb1ae348712bbe5d52188b9ebe8bea75b8",
     ".mathesis/generated.json": "0955270d734621aa80e1a9204c25f1e8ae2e55e455fb99401fcb645c6cc675f5",
     "CHANGELOG.md": "04448bfdd62eb7c941426203a3a73f8e7b8589814b7e249ea364d995859f09ef",
     "CITATION.cff": "d7d2e5f6237a47dca8efe2d2a1c600452d273ca6d1f1ec2b079bd15a8e2706aa",
@@ -56,6 +64,9 @@
     "site/en/index.html": "6074089b1e60bbe770cd2abf048857df7cb222ec0c1fcae6fb7fb30e6f805b18",
     "site/index.html": "a43e953a6151929e2cff93731fd760a0278e37360a84ffb8bd22b0c7de29ae6d",
     "site/mathesis-materials.json": "b17d4aa727d5edcf16b8b756cf36fdaad3ee9f55c521cf762db58f4c6ae98c3d",
+    "site/versions/v3/publication/paper.json": "0998c2f2adf84e1c7b8e3928442ff628766f27408f354d1b7c8c11832e513685",
+    "site/versions/v3/publication/paper.pdf": "a2a1b1a6d3aaeefd7a6909a2b7027c0a03287d1b328a447453bf74bc9ce9fb9e",
+    "site/versions/v3/publication/source.archive": "78046353a775cefaa61c30a3e572675941570324e9cb3cacc5db4d45427e9c96",
     "site/zh/index.html": "2cfbb6944e394ac49140365619976a40ada7e7832f98dbf5e63bfaceea3636be",
     "source.archive": "da99d1f3682c59285a8d9f3e47f664b8a5f844ae5c45da303328e3fef6f4ffa0",
     "versions/v2/.mathesis/generated.json": "ceba8f71fa771adc7a877ad2c432fc6a572f03d7fac3ee67d5dbf6270fcdead0",
@@ -72,7 +83,10 @@
     "versions/v2/manuscript/okada-conjectures-20261103/verify.py": "ab0e1bffc3b34bc8ba29738e500471fe9253e6d24d1686e51c2dddfbb93c44af",
     "versions/v2/paper.json": "20d60a104fdfb07054ec58a31e0d30d9a71eb3447cc39ab2d6d79d11251d8da2",
     "versions/v2/paper.pdf": "bee9c2388a14ba0ccfefe584385b3800a103614186e94567a2ffd8111443069e",
-    "versions/v2/source.archive": "da99d1f3682c59285a8d9f3e47f664b8a5f844ae5c45da303328e3fef6f4ffa0"
+    "versions/v2/source.archive": "da99d1f3682c59285a8d9f3e47f664b8a5f844ae5c45da303328e3fef6f4ffa0",
+    "versions/v3/publication/paper.json": "0998c2f2adf84e1c7b8e3928442ff628766f27408f354d1b7c8c11832e513685",
+    "versions/v3/publication/paper.pdf": "a2a1b1a6d3aaeefd7a6909a2b7027c0a03287d1b328a447453bf74bc9ce9fb9e",
+    "versions/v3/publication/source.archive": "78046353a775cefaa61c30a3e572675941570324e9cb3cacc5db4d45427e9c96"
   },
   "version": 2,
   "work": "okada-2020-premerged-determinant-nonpalindromic"

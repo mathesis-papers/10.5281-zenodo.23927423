@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 99129,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "a2a1b1a6d3aaeefd7a6909a2b7027c0a03287d1b328a447453bf74bc9ce9fb9e",
+      "sha256": "a2a1b1a6d3aaeefd7a6909a2b7027c0a03287d1b328a447453bf74bc9ce9fb9e"
+    },
+    "source": {
+      "bytes": 19398,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "78046353a775cefaa61c30a3e572675941570324e9cb3cacc5db4d45427e9c96",
+      "sha256": "78046353a775cefaa61c30a3e572675941570324e9cb3cacc5db4d45427e9c96"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Conjectures 9.63, 9.64 and 9.66 in Section 9.8.3, pp. 96–97, of Okada's arXiv:2003.02112v2 concern almost palindromicity of pre-merged Gaussian determinants. For fitting natural tuples with unit weights and any constant positive integral base shift, the zero-degree-shift determinant is not almost palindromic at width at least three. At width two it is almost palindromic exactly when the smaller tuple gap is one, giving the non-almost-palindromic proportion (lambda-2)(lambda-3)/(lambda(lambda+1)) for lambda>=2. At width at least three and every degree shift 0<=e<=G, almost palindromicity holds exactly when 2e=G. The all-shift characterization and interior-coefficient argument are due to So Okada.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": "10.5281/zenodo.23927423",
+    "current_version": 3,
+    "doi": "10.5281/zenodo.24389041",
+    "kind": "note",
+    "lean_source": {
+      "revision": "4a7117cee792c7d5598d7f4770577d557fb45137",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/4a7117cee792c7d5598d7f4770577d557fb45137/D5/S3/Combinatorics/GaussianQuotient/OkadaPreMergedNonPalindromic.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 99129,
+      "sha256": "a2a1b1a6d3aaeefd7a6909a2b7027c0a03287d1b328a447453bf74bc9ce9fb9e",
+      "url": "/api/v1/collected-papers/okada-2020-premerged-determinant-nonpalindromic/files/pdf?version=3"
+    },
+    "previous_version": "2",
+    "publication": "public",
+    "published_on": "2026-11-25T16:51:59.261447737Z",
+    "record": "okada-2020-premerged-determinant-nonpalindromic",
+    "repository_name": "10.5281-zenodo.23927423",
+    "source": {
+      "bytes": 19398,
+      "sha256": "78046353a775cefaa61c30a3e572675941570324e9cb3cacc5db4d45427e9c96",
+      "url": "/api/v1/collected-papers/okada-2020-premerged-determinant-nonpalindromic/files/source?version=3"
+    },
+    "title": "Almost palindromicity of Okada's pre-merged determinants",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": "2",
+        "published_on": "2026-11-25T16:51:59.261447737Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "okada-2020-premerged-determinant-nonpalindromic"
+  }
+}
