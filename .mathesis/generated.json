@@ -19,9 +19,9 @@
   "sha256": {
     "CHANGELOG.md": "04448bfdd62eb7c941426203a3a73f8e7b8589814b7e249ea364d995859f09ef",
     "CITATION.cff": "d7d2e5f6237a47dca8efe2d2a1c600452d273ca6d1f1ec2b079bd15a8e2706aa",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "bfb6923c88c450a0e56788f1c6e57e4eb87338a7b874289718912a467996d789",
+    "README.md": "dba9c20bcd37007756120977c9b5199db0065878b2099c5ab1800a951d0e3d57",
     "formalization/nodes.json": "179097187a55c0b881c0ba46d016817a5f01d67391cb79310c0b3c71682fa7ac",
     "manuscript/okada-conjectures-20261103/README.md": "fe14968f0c9e63e2ea1388b6781ebc13e5596add52f240dcc317af96577c3d4c",
     "manuscript/okada-conjectures-20261103/checked-results.json": "bfc47dde4a45d24d47333e230ef7d312fc2933059bb7abfa92b080682868bb55",
@@ -32,5 +32,5 @@
     "paper.pdf": "bee9c2388a14ba0ccfefe584385b3800a103614186e94567a2ffd8111443069e",
     "source.archive": "da99d1f3682c59285a8d9f3e47f664b8a5f844ae5c45da303328e3fef6f4ffa0"
   },
-  "snapshot_identity": "fb22ec846e9551c0753f627d2becc0bd68a18bac66ed64cf1a79830336a5af79"
+  "snapshot_identity": "b43dccf1b20997fa2f224a3146ef1ceb22489cc35170a58bf62741e82e0300eb"
 }
